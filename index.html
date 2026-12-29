@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171717">
+  <title>QuickCart — Good finds, delivered.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">q.</span> quickcart</a>
+  <nav><a href="#shop">Shop</a><a href="#about">About</a></nav>
+  <div class="top-actions">
+    <button class="text-btn" id="accountBtn">Sign in</button>
+    <button class="cart-btn" id="cartBtn">Bag <span id="cartCount">0</span></button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><p class="eyebrow">THE EVERYDAY EDIT · 2026</p><h1>Good finds.<br><em>Great prices.</em></h1><p class="hero-sub">A little something for every version of you. Thoughtfully picked, easy to love.</p><a class="primary-btn" href="#shop">Explore the store <span>↗</span></a><div class="hero-note">CURATED FOR YOUR EVERYDAY <span>✳</span></div></div>
+    <div class="hero-art"><div class="sun"></div><div class="art-card art-one"><span>01 / OBJECTS</span><b>Little<br>things.</b></div><div class="art-card art-two"><span>02 / LIVING</span><b>Big<br>energy.</b></div><div class="art-sticker">GOOD<br>STUFF<br>ONLY ✳</div></div>
+  </section>
+  <section class="shop-section" id="shop">
+    <div class="section-head"><div><p class="eyebrow">THE COLLECTION</p><h2>Find your next <em>favourite.</em></h2></div><p class="muted" id="productCount">Loading products…</p></div>
+    <div class="toolbar"><input id="searchInput" placeholder="Search the collection…" aria-label="Search products"><div id="categories" class="categories"></div></div>
+    <div id="products" class="product-grid"></div>
+  </section>
+  <section class="about-strip" id="about"><span>✳</span><div><p class="eyebrow">A BETTER WAY TO BROWSE</p><h2>Less scrolling. More <em>finding.</em></h2></div><p>Simple shopping, secure checkout, and order updates that keep you in the loop.</p></section>
+  <section class="admin-section hidden" id="adminPanel"><div class="section-head"><div><p class="eyebrow">STORE CONTROL</p><h2>Admin <em>desk.</em></h2></div><button class="outline-btn" id="refreshAdmin">Refresh data ↻</button></div><div class="admin-grid"><form id="productForm" class="panel"><h3>Add a product</h3><input name="name" placeholder="Product name" required><input name="category" placeholder="Category" required><input name="price" type="number" min="0" step="0.01" placeholder="Price (₹)" required><input name="stock" type="number" min="0" placeholder="Stock quantity" required><input name="image" placeholder="Image URL (optional)"><textarea name="description" placeholder="Short description"></textarea><button class="primary-btn">Add product</button></form><div class="panel"><h3>Manage orders</h3><div id="adminOrders"></div></div></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">q.</span> quickcart</a><span>Made for the good finds. © 2026</span><span>SHOP EASY. LIVE WELL.</span></footer>
+<div class="overlay hidden" id="modalOverlay"><div class="modal" id="modal"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body></html>
